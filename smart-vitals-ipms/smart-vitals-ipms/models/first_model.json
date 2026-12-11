@@ -1,0 +1,26 @@
+{
+  "target": "label",
+  "labels": [
+    "Normal",
+    "Warning",
+    "Critical"
+  ],
+  "features": [
+    "is_diabetic",
+    "hr",
+    "spo2",
+    "sbp",
+    "dbp",
+    "temp_c",
+    "glucose_mmol"
+  ],
+  "example_row": {
+    "is_diabetic": 1.0,
+    "hr": 100.3,
+    "spo2": 96.62,
+    "sbp": 142.05,
+    "dbp": 88.73,
+    "temp_c": 36.44,
+    "glucose_mmol": 5.72
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "best_model": "random_forest",
+  "results": {
+    "baseline_most_frequent": {
+      "accuracy": 0.7979166666666667,
+      "precision_macro": 0.2659722222222222,
+      "recall_macro": 0.3333333333333333,
+      "f1_macro": 0.2958671301660873,
+      "critical_recall": 0.0,
+      "confusion_matrix_labels": [
+        "Normal",
+        "Warning",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          383,
+          0,
+          0
+        ],
+        [
+          44,
+          0,
+          0
+        ],
+        [
+          53,
+          0,
+          0
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.9854166666666667,
+      "precision_macro": 0.9659876837014707,
+      "recall_macro": 0.9709453518384992,
+      "f1_macro": 0.9684387396042151,
+      "critical_recall": 0.9433962264150944,
+      "confusion_matrix_labels": [
+        "Normal",
+        "Warning",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          380,
+          0,
+          3
+        ],
+        [
+          0,
+          43,
+          1
+        ],
+        [
+          2,
+          1,
+          50
+        ]
+      ]
+    },
+    "hist_gradient_boosting": {
+      "accuracy": 0.9854166666666667,
+      "precision_macro": 0.9757219351571612,
+      "recall_macro": 0.9588209301249352,
+      "f1_macro": 0.9671076610339423,
+      "critical_recall": 0.9245283018867925,
+      "confusion_matrix_labels": [
+        "Normal",
+        "Warning",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          382,
+          0,
+          1
+        ],
+        [
+          1,
+          42,
+          1
+        ],
+        [
+          3,
+          1,
+          49
+        ]
+      ]
+    }
+  }
+}
